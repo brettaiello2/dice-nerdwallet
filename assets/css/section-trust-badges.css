@@ -1,0 +1,91 @@
+.c-trust-badges {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    padding: 30px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: var(--box-shadow);
+    margin: 0 auto;
+}
+
+.c-trust-badges .tb-label {
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    color: #718096;
+    display: none;
+}
+
+.c-trust-badges .trust-badge-viewport {
+    width: 100%;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent 0,
+        #000 8%,
+        #000 92%,
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to right,
+        transparent 0,
+        #000 8%,
+        #000 92%,
+        transparent 100%
+    );
+}
+
+.c-trust-badges .trust-badge-track {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 2rem;
+    width: max-content;
+    animation: trust-badge-scroll 30s linear infinite;
+}
+
+.c-trust-badges .trust-badge-viewport:hover .trust-badge-track {
+    animation-play-state: paused;
+}
+
+.c-trust-badges .badge-icon {
+    max-height: 16px;
+    width: auto;
+    flex: 0 0 auto;
+}
+
+@keyframes trust-badge-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(calc(-50% - 1rem)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .c-trust-badges .trust-badge-track {
+        animation: none;
+    }
+}
+
+@media (min-width: 768px) {
+    .c-trust-badges {
+        max-width: 1050px;
+        flex-direction: row;
+        align-items: center;
+        margin-top: -40px;
+    }
+
+    .c-trust-badges .tb-label {
+        display: block;
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+
+.c-trust-badges .badge-icon {
+    max-height: 23px;
+}
+
+}

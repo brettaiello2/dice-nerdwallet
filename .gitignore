@@ -1,0 +1,23 @@
+# WordPress config — NEVER commit (contains live DB credentials & secret keys)
+wp-config.php
+**/wp-config.php
+
+# Deploy / SFTP credentials (root)
+/sftp-config.json
+
+# Commercial/licensed fonts — do not redistribute publicly
+assets/fonts/Gotham/
+
+# Agent / editor local config
+.claude/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Dependencies / build artifacts (in case added later)
+node_modules/
+vendor/
