@@ -1,9 +1,4 @@
 <?php
-/**
- * Template Part: Comparison Table Horizontal
- *
- * Layout Slug: comparison_table_horizontal
- */
 
 $table_title = get_sub_field( 'table_section_title' );
 

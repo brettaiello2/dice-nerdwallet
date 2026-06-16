@@ -1,3 +1,4 @@
+
 <?php
 $section_title = get_sub_field( 'section_title' );
 $editorial_policy = get_sub_field('editorial_policy');
